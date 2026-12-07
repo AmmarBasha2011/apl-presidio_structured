@@ -1,0 +1,20 @@
+{
+  "name": "presidio_structured",
+  "package": "presidio_structured",
+  "version": "1.0.0",
+  "title": "مكتبة presidio_structured — مكتبة presidio_structured للغة APL للغة APL",
+  "description": "مكتبة presidio_structured للغة APL. كلمات عربية للغة APL تلف حزمة presidio_structured.",
+  "entry": "presidio_structured_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "presidio_structured"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "presidio_structured"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-presidio_structured"
+}
