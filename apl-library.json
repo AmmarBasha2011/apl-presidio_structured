@@ -3,7 +3,7 @@
  "package": "presidio_structured",
  "version": "1.0.0",
  "title": "مكتبة presidio_structured للغة APL",
- "description": "مكتبة presidio_structured للغة APL. كلمات عربية للغة APL تلف حزمة presidio_structured.",
+ "description": "إخفاء البيانات الشخصية في الجداول بأسماء عربية: التحليل والبناء والإعدادات.",
  "entry": "presidio_structured_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
